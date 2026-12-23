@@ -666,6 +666,118 @@ button, a { -webkit-tap-highlight-color: transparent; }
   font-size: 16px;
 }
 
+.console-sign-out {
+  border: 1px solid #dfe4ef;
+  border-radius: 7px;
+  padding: 9px 13px;
+  background: white;
+  color: #4d5b7d;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.admin-loading {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  color: #59678d;
+  font-weight: 700;
+}
+
+.admin-login-page {
+  min-height: 100vh;
+}
+
+.admin-login-home {
+  color: #59678d;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.admin-login-card {
+  width: min(440px, calc(100% - 32px));
+  margin: clamp(48px, 10vh, 100px) auto;
+  padding: 36px;
+  border: 1px solid #e6eaf2;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 16px 40px rgba(48, 65, 105, 0.09);
+}
+
+.admin-login-eyebrow {
+  margin: 0 0 12px;
+  color: #7585a9;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+}
+
+.admin-login-card h1 {
+  margin: 0;
+  color: #1d2745;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 34px;
+}
+
+.admin-login-intro {
+  margin: 10px 0 24px;
+  color: #737e9a;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.admin-login-form {
+  display: grid;
+  gap: 18px;
+}
+
+.admin-login-form label {
+  display: grid;
+  gap: 8px;
+  color: #424f70;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.admin-login-form input {
+  width: 100%;
+  min-height: 44px;
+  border: 1px solid #dce2ed;
+  border-radius: 7px;
+  padding: 0 12px;
+  background: #fff;
+  color: #20263c;
+}
+
+.admin-login-form input:focus {
+  outline: 2px solid #9aaccd;
+  outline-offset: 1px;
+}
+
+.admin-login-form button {
+  min-height: 46px;
+  margin-top: 4px;
+  border: 0;
+  border-radius: 7px;
+  background: #3f527e;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.admin-login-message {
+  margin: 0 0 18px;
+  border: 1px solid #ead9d7;
+  border-radius: 7px;
+  padding: 12px;
+  background: #fff8f7;
+  color: #8a4441;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
 @media (max-width: 850px) {
   .console-header { padding: 0 20px; }
   .console-nav a:not(.console-active) { display: none; }
@@ -681,6 +793,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .welcome-row h1 { font-size: 31px; }
   .admin-content { padding-top: 34px; }
   .admin-heading h1 { font-size: 36px; }
+  .console-sign-out { padding: 8px 10px; }
 }
 
 @media (max-width: 520px) {
@@ -696,4 +809,5 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .admin-stats article { min-height: 110px; padding: 16px; }
   .admin-stats strong { font-size: 26px; }
   .admin-settings { padding: 22px 18px 14px; }
+  .admin-login-card { padding: 28px 22px; }
 }

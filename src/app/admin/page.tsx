@@ -1,6 +1,21 @@
+import { Suspense } from "react";
 import Link from "next/link";
+import { redirect } from "next/navigation";
+import { logout } from "@/app/admin/actions";
+import { getAdminSession } from "@/lib/admin-auth";
 
 export default function AdminDashboard() {
+  return (
+    <Suspense fallback={<div className="console-page admin-loading">Loading admin console...</div>}>
+      <AdminDashboardContent />
+    </Suspense>
+  );
+}
+
+async function AdminDashboardContent() {
+  const session = await getAdminSession();
+  if (!session) redirect("/admin/login");
+
   return (
     <div className="console-page admin-page">
       <header className="console-header">
@@ -13,12 +28,17 @@ export default function AdminDashboard() {
           <Link href="/member">Member desk</Link>
           <Link className="console-active" href="/admin">Admin console</Link>
         </nav>
+        <form action={logout}>
+          <button className="console-sign-out" type="submit">Sign out</button>
+        </form>
       </header>
 
       <main className="admin-content">
         <div className="admin-heading">
           <h1>Admin console</h1>
-          <p>Access is provisioned manually. Every action is permission-checked on the server.</p>
+          <p>
+            Signed in as {session.email}. Metrics below are demo placeholders and are not connected to live data.
+          </p>
         </div>
 
         <section className="admin-stats" aria-label="Platform statistics">
