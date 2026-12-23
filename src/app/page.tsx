@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { FormEvent, useState } from "react";
 
 const hotels = [
@@ -59,8 +60,8 @@ export default function Home() {
           <a href="#community">Community</a>
         </div>
         <div className="nav-actions">
-          <button className="text-button" type="button">Sign in</button>
-          <button className="primary-button" type="button">Get started</button>
+          <Link className="text-button" href="/member">Sign in</Link>
+          <Link className="primary-button" href="/member">Get started</Link>
         </div>
       </nav>
 
