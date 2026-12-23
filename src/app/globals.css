@@ -321,8 +321,10 @@ button, a { -webkit-tap-highlight-color: transparent; }
 
 @media (max-width: 520px) {
   .nav-shell { height: 70px; padding: 0 20px; }
-  .text-button { display: none; }
-  .primary-button { padding: 10px 12px; }
+  .brand span:last-child { display: none; }
+  .nav-actions { gap: 4px; }
+  .nav-actions .text-button { display: block; padding: 8px; font-size: 12px; }
+  .nav-actions .primary-button { padding: 9px 10px; font-size: 12px; }
   .hero { min-height: 530px; align-items: start; padding-top: 70px; }
   .hero h1 { font-size: 52px; }
   .hero-copy { max-width: 390px; font-size: 15px; }

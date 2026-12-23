@@ -60,8 +60,8 @@ export default function Home() {
           <a href="#community">Community</a>
         </div>
         <div className="nav-actions">
-          <Link className="text-button" href="/member">Sign in</Link>
-          <Link className="primary-button" href="/member">Get started</Link>
+          <Link className="text-button" href="/admin">Admin console</Link>
+          <Link className="primary-button" href="/member">Member dashboard</Link>
         </div>
       </nav>
 
